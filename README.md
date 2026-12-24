@@ -1,4 +1,4 @@
-# future boîte à outils réseau en C# : 1 fonction par couche du modèle OSI
+# future boîte à outils réseau en python : 1 fonction par couche du modèle OSI
 
 - 7 Application Requête HTTP : code de réponse et en-têtes
 - 6 Présentation : Lecture du certificat TLS d'un site
